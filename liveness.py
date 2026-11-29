@@ -1,6 +1,5 @@
 """Parte a implementar pelo grupo. Consulte ENUNCIADO.pdf."""
-from backend_api import REGISTERS, CFG, BasicBlock, Liveness
-from backend_api import InstructionLiveness
+from backend_api import REGISTERS, CFG, BasicBlock, Liveness, InstructionLiveness
 from ir import uses, defs
 
 
